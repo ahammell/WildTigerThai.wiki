@@ -1,4 +1,9 @@
+HIT EDIT PAGE TO EDIT THIS, NOT CUSTOM FOOTER
+
 Use this to log hours spent in the following format: Name, Date, Hours.
 
 
 Nathan, 1/7/2019, 3
+Austin, 1/7/2019, 3
+Austin, 1/8/2019, 3
+Nathan, 1/8/2019. 5.5
